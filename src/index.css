@@ -1,0 +1,178 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #1f1f1f;
+}
+.app {
+  height: 100vh;
+  color: white;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-header {
+  margin-top: 7rem;
+  display: flex;
+}
+
+.app-title {
+  flex: 0.5;
+  text-align: center;
+  align-self: center;
+}
+
+.header-div {
+  flex: 1;
+  position: relative;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+
+  /* border: 1px solid white; */
+}
+
+.lunar-animation {
+  position: absolute;
+  width: 550px;
+  height: 550px;
+
+  z-index: 1;
+  filter: blur(20px);
+  opacity: 0.3;
+
+  border-radius: 50%;
+  background-color: rgb(255, 123, 0);
+  margin-bottom: 10px;
+
+  animation: lunar-animation-glow 5s ease infinite;
+}
+
+@keyframes lunar-animation-glow {
+  0% {
+    transform: scale(1);
+    opacity: 0.3;
+  }
+  50% {
+    transform: scale(1.05);
+    opacity: 0.4;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 0.3;
+  }
+}
+
+.meteor {
+  position: absolute;
+  background-color: white;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  z-index: 10;
+}
+
+.m1 {
+  animation: meteor-move 1s linear infinite;
+  animation-delay: 800ms;
+  margin-left: 80%;
+  margin-bottom: 30%;
+}
+
+.m2 {
+  animation: meteor-move 1s linear infinite;
+  animation-delay: 100ms;
+  margin-left: 85%;
+  margin-bottom: 40%;
+}
+
+.m3 {
+  animation: meteor-move 1s linear infinite;
+  animation-delay: 400ms;
+  margin-left: 90%;
+  margin-bottom: 70%;
+}
+
+.meteor-active {
+  width: 10px;
+  height: 10px;
+}
+
+@keyframes meteor-move {
+  0% {
+    transform: translate(0, 0) scale(0.5);
+    opacity: 0.3;
+  }
+  25% {
+    transform: translate(-8.75vw, 6.25vh) scale(.2);
+    opacity: 1;
+  }
+  50% {
+    transform: translate(-17.5vw, 12.5vh) scale(1.5);
+    opacity: 1;
+  }
+  100% {
+    transform: translate(-35vw, 25vh) scale(0.2);
+    opacity: 0.3;
+  }
+}
+
+.header-div-left {
+  position: relative;
+  overflow: hidden;
+  border-radius: 50%;;
+}
+
+.header-img-left {
+  position: absolute;
+  width: 700px;
+}
+
+.header-img-right {
+  width: 500px;
+}
+
+.header-img-mask-right {
+  mask-image: url("./assets/header-augusta-mask.png");
+  mask-size: contain;
+  mask-repeat: no-repeat;
+  mask-size: 100% auto;
+  mask-position: center;
+}
+
+.app-main {
+  border: 1px solid white;
+  margin-top: 10rem;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  position: relative;
+}
+
+.main-image-container {
+  position: relative;
+  flex: 1;
+  border: 1px solid white;
+}
+
+.main-img {
+  flex: 1;
+  height: 500px;
+  mask-image: url("./assets/septimont-mask.png");
+  mask-repeat: no-repeat;
+  mask-position: center;
+  mask-size: 120% auto;
+}
+
+.main-text-container {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.main-text {
+  margin: 5rem;
+  font-size: 2rem;
+}
